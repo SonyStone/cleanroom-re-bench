@@ -1,0 +1,19 @@
+version = "1.0"
+
+[metadata]
+author_name = "CleanRoom-RE-Bench"
+difficulty = "frontier-hard"
+category = "obfuscated-cff-re"
+tags = ["reverse-engineering", "static-analysis", "arm64", "control-flow-flattening", "opaque-predicates", "clean-room"]
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192

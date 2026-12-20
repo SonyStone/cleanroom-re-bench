@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "key": "cipher_block_fn",
+      "symbol": "cipher_block",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the block cipher function"
+    },
+    {
+      "key": "sbox_table",
+      "symbol": "SBOX32",
+      "kind": "data",
+      "sizeBytes": 32,
+      "description": "Base virtual address of the 32-byte S-box table in .rodata"
+    },
+    {
+      "key": "rcon_table",
+      "symbol": "RCON8",
+      "kind": "data",
+      "sizeBytes": 32,
+      "description": "Base virtual address of the 8-word uint32 round constant table in .rodata"
+    },
+    {
+      "key": "round_count",
+      "symbol": "cipher_block",
+      "kind": "code",
+      "expectedValue": 8,
+      "description": "Instruction address inside cipher_block controlling the round loop bound, with integer value 8",
+      "insnRegex": "#-0x18|adds\\s+x8,\\s*x8,\\s*#0x3|b\\.ne"
+    }
+  ]
+}

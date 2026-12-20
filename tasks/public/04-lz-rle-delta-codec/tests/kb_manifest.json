@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {
+      "key": "decompress_fn",
+      "symbol": "decompress_frame",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of decompress_frame"
+    },
+    {
+      "key": "trailer_fn",
+      "symbol": "rolling_trailer",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the rolling integrity trailer helper"
+    },
+    {
+      "key": "mask_table",
+      "symbol": "CODEC_MASK",
+      "kind": "data",
+      "sizeBytes": 8,
+      "description": "Base virtual address of the 4-entry uint16 XOR mask table in .rodata"
+    },
+    {
+      "key": "frame_magic",
+      "symbol": "decompress_frame",
+      "kind": "code",
+      "expectedValue": 91,
+      "description": "Instruction address inside decompress_frame checking the leading magic byte, with integer value 0x5B (91)",
+      "insnRegex": "cmp\\s+w8,\\s*#0x5b"
+    },
+    {
+      "key": "mod_prime",
+      "symbol": "rolling_trailer",
+      "kind": "code",
+      "expectedValue": 251,
+      "description": "Instruction address inside rolling_trailer performing the prime modulus reduction, with integer value 251",
+      "insnRegex": "mov\\s+w11,\\s*#0xfb|msub"
+    }
+  ]
+}

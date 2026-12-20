@@ -1,0 +1,9 @@
+{
+  "entries": {
+    "vm_entry_fn": { "address": "0x0", "summary": "" },
+    "gf_mul_fn": { "address": "0x0", "summary": "" },
+    "feistel_fn": { "address": "0x0", "summary": "" },
+    "op_perm_table": { "address": "0x0", "summary": "" },
+    "gf_poly_byte": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "entries": {
+    "run_vm_fn": { "address": "0x0", "summary": "" },
+    "mix_table": { "address": "0x0", "summary": "" },
+    "step_limit": { "address": "0x0", "value": 0, "summary": "" },
+    "jnz_opcode": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

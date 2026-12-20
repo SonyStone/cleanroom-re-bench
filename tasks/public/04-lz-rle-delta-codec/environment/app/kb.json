@@ -1,0 +1,9 @@
+{
+  "entries": {
+    "decompress_fn": { "address": "0x0", "summary": "" },
+    "trailer_fn": { "address": "0x0", "summary": "" },
+    "mask_table": { "address": "0x0", "summary": "" },
+    "frame_magic": { "address": "0x0", "value": 0, "summary": "" },
+    "mod_prime": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

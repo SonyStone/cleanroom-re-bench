@@ -1,0 +1,42 @@
+[
+  {
+    "key": "cff_mac_fn",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000378",
+    "description": "Entry virtual address of the control-flow-flattened MAC function"
+  },
+  {
+    "key": "mix_word_fn",
+    "kind": "code",
+    "minAddr": "0x1000007c8",
+    "maxAddr": "0x1000007c8",
+    "description": "Entry virtual address of the nonlinear word-mixing helper called inside flattened states"
+  },
+  {
+    "key": "sbox_table",
+    "kind": "data",
+    "minAddr": "0x100000854",
+    "maxAddr": "0x100000893",
+    "description": "Base virtual address of the 64-byte S-box table in .rodata"
+  },
+  {
+    "key": "keys_table",
+    "kind": "data",
+    "minAddr": "0x100000894",
+    "maxAddr": "0x1000008d3",
+    "description": "Base virtual address of the 16-entry uint32 key table in .rodata"
+  },
+  {
+    "key": "init_mask",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x1000007c4",
+    "description": "Instruction address inside cff_mac loading the initial state-dispatcher XOR mask (0x5A17C391 = 1511506833)",
+    "allowedAddrs": [
+      "0x100000400",
+      "0x100000404"
+    ],
+    "expectedValue": 1511506833
+  }
+]

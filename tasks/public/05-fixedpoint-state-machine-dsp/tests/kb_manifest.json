@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "key": "process_dsp_fn",
+      "symbol": "process_dsp",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the fixed-point DSP state-machine processor"
+    },
+    {
+      "key": "dsp_lut",
+      "symbol": "DSP_LUT",
+      "kind": "data",
+      "sizeBytes": 64,
+      "description": "Base virtual address of the 32-entry signed int16 wave-shaping LUT in .rodata"
+    },
+    {
+      "key": "sat_limit",
+      "symbol": "process_dsp",
+      "kind": "code",
+      "expectedValue": 536805376,
+      "description": "Instruction address inside process_dsp loading the Q16.16 saturation clamp bound, with integer value 0x1FFF0000 (536805376)",
+      "insnRegex": "0x1fff0000|0xe001"
+    },
+    {
+      "key": "state0_thresh",
+      "symbol": "process_dsp",
+      "kind": "code",
+      "expectedValue": 98304,
+      "description": "Instruction address inside process_dsp comparing |y| against the state 0 -> 1 rising threshold, with integer value 0x18000 (98304)",
+      "insnRegex": "#0x18,\\s*lsl\\s*#12"
+    }
+  ]
+}

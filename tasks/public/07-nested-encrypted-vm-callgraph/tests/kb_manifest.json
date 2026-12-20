@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "key": "vm_entry_fn",
+      "symbol": "run_encrypted_vm",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of run_encrypted_vm"
+    },
+    {
+      "key": "gf_mul_fn",
+      "symbol": "gf_mul_poly",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the GF(2^8) polynomial multiplication helper"
+    },
+    {
+      "key": "feistel_fn",
+      "symbol": "feistel_pair",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the 2-round Feistel pair-mixing helper"
+    },
+    {
+      "key": "op_perm_table",
+      "symbol": "OP_PERM",
+      "kind": "data",
+      "sizeBytes": 16,
+      "description": "Base virtual address of the 16-byte opcode permutation table in .rodata"
+    },
+    {
+      "key": "gf_poly_byte",
+      "symbol": "gf_mul_poly",
+      "kind": "code",
+      "expectedValue": 105,
+      "description": "Instruction address inside gf_mul_poly applying the GF(2^8) reduction byte (0x69 = 105)",
+      "insnRegex": "#0x69"
+    }
+  ]
+}

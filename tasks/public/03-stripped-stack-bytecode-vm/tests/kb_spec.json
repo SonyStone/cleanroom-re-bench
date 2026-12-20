@@ -1,0 +1,40 @@
+[
+  {
+    "key": "run_vm_fn",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000378",
+    "description": "Entry virtual address of the bytecode VM execution loop"
+  },
+  {
+    "key": "mix_table",
+    "kind": "data",
+    "minAddr": "0x100000690",
+    "maxAddr": "0x1000006cf",
+    "description": "Base virtual address of the 16-entry uint32 mix lookup table in .rodata"
+  },
+  {
+    "key": "step_limit",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x1000005e4",
+    "description": "Instruction address inside run_vm enforcing the maximum instruction step budget, with integer value 256",
+    "allowedAddrs": [
+      "0x100000574",
+      "0x1000005bc"
+    ],
+    "expectedValue": 256
+  },
+  {
+    "key": "jnz_opcode",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x1000005e4",
+    "description": "Instruction address inside run_vm dispatching the conditional relative jump opcode, with integer value 0x50 (80)",
+    "allowedAddrs": [
+      "0x1000003c8",
+      "0x1000003cc"
+    ],
+    "expectedValue": 80
+  }
+]

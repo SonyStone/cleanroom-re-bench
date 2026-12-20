@@ -1,0 +1,9 @@
+{
+  "entries": {
+    "parse_packet_fn": { "address": "0x0", "summary": "" },
+    "crc16_fn": { "address": "0x0", "summary": "" },
+    "crc_table": { "address": "0x0", "summary": "" },
+    "magic_header": { "address": "0x0", "value": 0, "summary": "" },
+    "crc_init": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

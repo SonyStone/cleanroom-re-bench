@@ -1,0 +1,46 @@
+[
+  {
+    "key": "parse_packet_fn",
+    "kind": "code",
+    "minAddr": "0x1000003d8",
+    "maxAddr": "0x1000003d8",
+    "description": "Entry virtual address of the packet parser function"
+  },
+  {
+    "key": "crc16_fn",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000378",
+    "description": "Entry virtual address of the custom CRC-16 helper"
+  },
+  {
+    "key": "crc_table",
+    "kind": "data",
+    "minAddr": "0x100000680",
+    "maxAddr": "0x10000069f",
+    "description": "Base virtual address of the 16-entry uint16 CRC lookup table in .rodata"
+  },
+  {
+    "key": "magic_header",
+    "kind": "code",
+    "minAddr": "0x1000003d8",
+    "maxAddr": "0x100000588",
+    "description": "Instruction address inside parse_packet checking the 16-bit magic header, with integer value (0xC75A = 51034)",
+    "allowedAddrs": [
+      "0x1000003e8",
+      "0x1000003ec"
+    ],
+    "expectedValue": 51034
+  },
+  {
+    "key": "crc_init",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x1000003d4",
+    "description": "Instruction address inside crc16_custom loading the initial CRC-16 seed, with integer value (0x5E2F = 24111)",
+    "allowedAddrs": [
+      "0x10000037c"
+    ],
+    "expectedValue": 24111
+  }
+]

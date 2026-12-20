@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "key": "run_vm_fn",
+      "symbol": "run_vm",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the bytecode VM execution loop"
+    },
+    {
+      "key": "mix_table",
+      "symbol": "VM_MIX_TBL",
+      "kind": "data",
+      "sizeBytes": 64,
+      "description": "Base virtual address of the 16-entry uint32 mix lookup table in .rodata"
+    },
+    {
+      "key": "step_limit",
+      "symbol": "run_vm",
+      "kind": "code",
+      "expectedValue": 256,
+      "description": "Instruction address inside run_vm enforcing the maximum instruction step budget, with integer value 256",
+      "insnRegex": "cmp\\s+w16,\\s*#0xff|mov\\s+w9,\\s*#0xfe"
+    },
+    {
+      "key": "jnz_opcode",
+      "symbol": "run_vm",
+      "kind": "code",
+      "expectedValue": 80,
+      "description": "Instruction address inside run_vm dispatching the conditional relative jump opcode, with integer value 0x50 (80)",
+      "insnRegex": "cmp\\s+w17,\\s*#0x4f|b\\.hi"
+    }
+  ]
+}

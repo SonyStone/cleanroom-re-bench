@@ -1,0 +1,41 @@
+[
+  {
+    "key": "vm_entry_fn",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000378",
+    "description": "Entry virtual address of run_encrypted_vm"
+  },
+  {
+    "key": "gf_mul_fn",
+    "kind": "code",
+    "minAddr": "0x100000830",
+    "maxAddr": "0x100000830",
+    "description": "Entry virtual address of the GF(2^8) polynomial multiplication helper"
+  },
+  {
+    "key": "feistel_fn",
+    "kind": "code",
+    "minAddr": "0x100000740",
+    "maxAddr": "0x100000740",
+    "description": "Entry virtual address of the 2-round Feistel pair-mixing helper"
+  },
+  {
+    "key": "op_perm_table",
+    "kind": "data",
+    "minAddr": "0x10000093a",
+    "maxAddr": "0x100000949",
+    "description": "Base virtual address of the 16-byte opcode permutation table in .rodata"
+  },
+  {
+    "key": "gf_poly_byte",
+    "kind": "code",
+    "minAddr": "0x100000830",
+    "maxAddr": "0x100000936",
+    "description": "Instruction address inside gf_mul_poly applying the GF(2^8) reduction byte (0x69 = 105)",
+    "allowedAddrs": [
+      "0x100000844"
+    ],
+    "expectedValue": 105
+  }
+]

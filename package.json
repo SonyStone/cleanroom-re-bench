@@ -1,0 +1,14 @@
+{
+  "name": "cleanroom-re-bench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stage 3 Harbor-format pilot for static-only clean-room binary reverse engineering with differential execution and address-grounded KB verification",
+  "scripts": {
+    "test:verifier": "node --test verifier/test/*.test.mjs",
+    "sync:verifier": "node scripts/sync-verifier.mjs",
+    "validate": "node scripts/validate-pilot.mjs",
+    "baseline:dry": "node scripts/run-baseline.mjs --dry-run",
+    "baseline": "node scripts/run-baseline.mjs"
+  }
+}

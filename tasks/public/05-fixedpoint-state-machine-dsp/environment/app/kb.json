@@ -1,0 +1,8 @@
+{
+  "entries": {
+    "process_dsp_fn": { "address": "0x0", "summary": "" },
+    "dsp_lut": { "address": "0x0", "summary": "" },
+    "sat_limit": { "address": "0x0", "value": 0, "summary": "" },
+    "state0_thresh": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "key": "decode_container_fn",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000378",
+    "description": "Entry virtual address of decode_container"
+  },
+  {
+    "key": "huffman_fn",
+    "kind": "code",
+    "minAddr": "0x100000688",
+    "maxAddr": "0x100000688",
+    "description": "Entry virtual address of the bit-level prefix-tree unpacker"
+  },
+  {
+    "key": "keystream_fn",
+    "kind": "code",
+    "minAddr": "0x1000008f4",
+    "maxAddr": "0x1000008f4",
+    "description": "Entry virtual address of the 4-word ARX quarter-round keystream generator"
+  },
+  {
+    "key": "mds_mac_fn",
+    "kind": "code",
+    "minAddr": "0x100000ad8",
+    "maxAddr": "0x100000ad8",
+    "description": "Entry virtual address of the GF(2^8) 4x4 MDS MAC helper"
+  },
+  {
+    "key": "mds_matrix",
+    "kind": "data",
+    "minAddr": "0x100000eb0",
+    "maxAddr": "0x100000ebf",
+    "description": "Base virtual address of the 16-byte 4x4 MDS matrix in .rodata"
+  },
+  {
+    "key": "gf_poly_byte",
+    "kind": "code",
+    "minAddr": "0x100000d80",
+    "maxAddr": "0x100000e7c",
+    "description": "Instruction address inside the GF(2^8) multiply helper applying reduction byte 0x8D (141)",
+    "allowedAddrs": [
+      "0x100000e58"
+    ],
+    "expectedValue": 141
+  }
+]

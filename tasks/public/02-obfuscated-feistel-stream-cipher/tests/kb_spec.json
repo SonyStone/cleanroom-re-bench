@@ -1,0 +1,36 @@
+[
+  {
+    "key": "cipher_block_fn",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000378",
+    "description": "Entry virtual address of the block cipher function"
+  },
+  {
+    "key": "sbox_table",
+    "kind": "data",
+    "minAddr": "0x100000460",
+    "maxAddr": "0x10000047f",
+    "description": "Base virtual address of the 32-byte S-box table in .rodata"
+  },
+  {
+    "key": "rcon_table",
+    "kind": "data",
+    "minAddr": "0x100000480",
+    "maxAddr": "0x10000049f",
+    "description": "Base virtual address of the 8-word uint32 round constant table in .rodata"
+  },
+  {
+    "key": "round_count",
+    "kind": "code",
+    "minAddr": "0x100000378",
+    "maxAddr": "0x100000418",
+    "description": "Instruction address inside cipher_block controlling the round loop bound, with integer value 8",
+    "allowedAddrs": [
+      "0x100000378",
+      "0x100000404",
+      "0x100000408"
+    ],
+    "expectedValue": 8
+  }
+]

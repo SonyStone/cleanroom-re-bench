@@ -1,0 +1,9 @@
+{
+  "entries": {
+    "cff_mac_fn": { "address": "0x0", "summary": "" },
+    "mix_word_fn": { "address": "0x0", "summary": "" },
+    "sbox_table": { "address": "0x0", "summary": "" },
+    "keys_table": { "address": "0x0", "summary": "" },
+    "init_mask": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

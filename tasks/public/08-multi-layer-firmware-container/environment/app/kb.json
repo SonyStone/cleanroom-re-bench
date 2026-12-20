@@ -1,0 +1,10 @@
+{
+  "entries": {
+    "decode_container_fn": { "address": "0x0", "summary": "" },
+    "huffman_fn": { "address": "0x0", "summary": "" },
+    "keystream_fn": { "address": "0x0", "summary": "" },
+    "mds_mac_fn": { "address": "0x0", "summary": "" },
+    "mds_matrix": { "address": "0x0", "summary": "" },
+    "gf_poly_byte": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

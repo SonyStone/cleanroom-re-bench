@@ -1,0 +1,47 @@
+[
+  {
+    "key": "decompress_fn",
+    "kind": "code",
+    "minAddr": "0x1000004d0",
+    "maxAddr": "0x1000004d0",
+    "description": "Entry virtual address of decompress_frame"
+  },
+  {
+    "key": "trailer_fn",
+    "kind": "code",
+    "minAddr": "0x100000460",
+    "maxAddr": "0x100000460",
+    "description": "Entry virtual address of the rolling integrity trailer helper"
+  },
+  {
+    "key": "mask_table",
+    "kind": "data",
+    "minAddr": "0x100000910",
+    "maxAddr": "0x100000917",
+    "description": "Base virtual address of the 4-entry uint16 XOR mask table in .rodata"
+  },
+  {
+    "key": "frame_magic",
+    "kind": "code",
+    "minAddr": "0x1000004d0",
+    "maxAddr": "0x10000084c",
+    "description": "Instruction address inside decompress_frame checking the leading magic byte, with integer value 0x5B (91)",
+    "allowedAddrs": [
+      "0x1000004dc"
+    ],
+    "expectedValue": 91
+  },
+  {
+    "key": "mod_prime",
+    "kind": "code",
+    "minAddr": "0x100000460",
+    "maxAddr": "0x1000004cc",
+    "description": "Instruction address inside rolling_trailer performing the prime modulus reduction, with integer value 251",
+    "allowedAddrs": [
+      "0x100000474",
+      "0x10000048c",
+      "0x10000049c"
+    ],
+    "expectedValue": 251
+  }
+]

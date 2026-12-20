@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {
+      "key": "parse_packet_fn",
+      "symbol": "parse_packet",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the packet parser function"
+    },
+    {
+      "key": "crc16_fn",
+      "symbol": "crc16_custom",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the custom CRC-16 helper"
+    },
+    {
+      "key": "crc_table",
+      "symbol": "CRC_NIBBLE_TBL",
+      "kind": "data",
+      "sizeBytes": 32,
+      "description": "Base virtual address of the 16-entry uint16 CRC lookup table in .rodata"
+    },
+    {
+      "key": "magic_header",
+      "symbol": "parse_packet",
+      "kind": "code",
+      "expectedValue": 51034,
+      "description": "Instruction address inside parse_packet checking the 16-bit magic header, with integer value (0xC75A = 51034)",
+      "insnRegex": "0xc75a|cmp\\s+w9,\\s*w8"
+    },
+    {
+      "key": "crc_init",
+      "symbol": "crc16_custom",
+      "kind": "code",
+      "expectedValue": 24111,
+      "description": "Instruction address inside crc16_custom loading the initial CRC-16 seed, with integer value (0x5E2F = 24111)",
+      "insnRegex": "0x5e2f"
+    }
+  ]
+}

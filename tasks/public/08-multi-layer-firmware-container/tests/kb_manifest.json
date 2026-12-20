@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "key": "decode_container_fn",
+      "symbol": "decode_container",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of decode_container"
+    },
+    {
+      "key": "huffman_fn",
+      "symbol": "unpack_huffman_nibbles",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the bit-level prefix-tree unpacker"
+    },
+    {
+      "key": "keystream_fn",
+      "symbol": "arx_keystream_block",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the 4-word ARX quarter-round keystream generator"
+    },
+    {
+      "key": "mds_mac_fn",
+      "symbol": "compute_mds_mac",
+      "kind": "code",
+      "exactEntry": true,
+      "description": "Entry virtual address of the GF(2^8) 4x4 MDS MAC helper"
+    },
+    {
+      "key": "mds_matrix",
+      "symbol": "MDS_MAT",
+      "kind": "data",
+      "sizeBytes": 16,
+      "description": "Base virtual address of the 16-byte 4x4 MDS matrix in .rodata"
+    },
+    {
+      "key": "gf_poly_byte",
+      "symbol": "gf_mul_18d",
+      "kind": "code",
+      "expectedValue": 141,
+      "description": "Instruction address inside the GF(2^8) multiply helper applying reduction byte 0x8D (141)",
+      "insnRegex": "#0x8d"
+    }
+  ]
+}

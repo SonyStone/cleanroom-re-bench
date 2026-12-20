@@ -1,0 +1,8 @@
+{
+  "entries": {
+    "cipher_block_fn": { "address": "0x0", "summary": "" },
+    "sbox_table": { "address": "0x0", "summary": "" },
+    "rcon_table": { "address": "0x0", "summary": "" },
+    "round_count": { "address": "0x0", "value": 0, "summary": "" }
+  }
+}

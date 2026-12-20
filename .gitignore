@@ -1,0 +1,9 @@
+node_modules/
+results/
+tasks/private-holdout/
+**/private-holdout/
+artifacts/
+*.log
+.DS_Store
+.env
+.env.*
